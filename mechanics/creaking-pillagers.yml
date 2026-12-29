@@ -1,0 +1,8 @@
+title: "A creaking does not scare a pillager patrol"
+category: mobs
+version: "26.3"
+edition: java
+setup: "Let a patrol walk towards a creaking."
+result: "They kept coming."
+tries: unknown
+tested_by: sylwekkudaj-cmyk

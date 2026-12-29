@@ -1,0 +1,8 @@
+title: "A cushion keeps a wooden pressure plate down"
+category: redstone
+version: "26.3"
+edition: java
+setup: "Put a cushion on a wooden plate and step on it once. Repeat with a stone plate."
+result: "Wood: the lamp was still on after 63 seconds. Stone: it went out."
+tries: unknown
+tested_by: sylwekkudaj-cmyk

@@ -1,0 +1,9 @@
+title: "A fenced armadillo does not keep spiders away"
+category: mobs
+version: "26.3"
+edition: java
+setup: "Put an armadillo in a fence next to the player and spawn 8 spiders."
+result: "8 of 8 spiders reached the player."
+tries: 1
+note: "A loose armadillo did keep them away in our test."
+tested_by: sylwekkudaj-cmyk

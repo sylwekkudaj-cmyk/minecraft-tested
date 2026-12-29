@@ -1,0 +1,8 @@
+title: "A vindicator named Johnny ignores pillagers"
+category: mobs
+version: "26.3"
+edition: java
+setup: "Name a vindicator Johnny and put other mobs next to it."
+result: "It attacks almost everything, but not a pillager."
+tries: unknown
+tested_by: sylwekkudaj-cmyk

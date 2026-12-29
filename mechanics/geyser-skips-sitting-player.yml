@@ -1,0 +1,8 @@
+title: "A geyser does not lift a sitting player"
+category: redstone
+version: "26.3"
+edition: java
+setup: "Sit above a geyser for 10 seconds, then stand up. Repeat with 1 to 5 blocks of water."
+result: "Sitting: nothing. Standing up: 6.8, 12.8, 18.5 and 23.2 blocks high for 1 to 4 water. 5 water: nothing."
+tries: unknown
+tested_by: sylwekkudaj-cmyk

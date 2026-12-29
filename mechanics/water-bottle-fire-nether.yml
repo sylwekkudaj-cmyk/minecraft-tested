@@ -1,0 +1,9 @@
+title: "A splash water bottle puts you out in the Nether"
+category: survival
+version: "26.3"
+edition: java
+setup: "Burn in the Nether and throw a splash water bottle at your feet."
+result: "The fire stops at once."
+tries: unknown
+note: "Water from a bucket evaporates there."
+tested_by: sylwekkudaj-cmyk

@@ -1,0 +1,9 @@
+title: "A geyser throws sand back up"
+category: redstone
+version: "26.3"
+edition: java
+setup: "A trapdoor of 10 sand blocks over a geyser."
+result: "10 of 10 blocks came back, every cycle."
+tries: 6
+note: "The floor closes after about 16 ticks."
+tested_by: sylwekkudaj-cmyk

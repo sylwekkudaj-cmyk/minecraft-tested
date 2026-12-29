@@ -1,0 +1,9 @@
+title: "Taking items off a shelf can put your armour on"
+category: redstone
+version: "26.3"
+edition: java
+setup: "A shelf with 3 items, a comparator behind it and 4 dispensers with armour next to you."
+result: "The full set is on 6 ticks after the click."
+tries: unknown
+note: "While you build it, an empty shelf fires the dispensers. Put the armour in last."
+tested_by: sylwekkudaj-cmyk

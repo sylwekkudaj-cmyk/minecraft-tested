@@ -1,0 +1,8 @@
+title: "Weaving lets you run through cobwebs"
+category: survival
+version: "26.3"
+edition: java
+setup: "Walk through 10 cobwebs with and without a potion of Weaving."
+result: "236 ticks with it, 453 without."
+tries: unknown
+tested_by: sylwekkudaj-cmyk

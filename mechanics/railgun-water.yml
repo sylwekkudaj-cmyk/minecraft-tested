@@ -1,0 +1,8 @@
+title: "The arrow railgun breaks without water on the rail"
+category: combat
+version: "26.3"
+edition: java
+setup: "Water only in the ladder block, not on the rail."
+result: "From 15 minecarts the machine blew itself up."
+tries: unknown
+tested_by: sylwekkudaj-cmyk

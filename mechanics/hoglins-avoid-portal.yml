@@ -1,0 +1,8 @@
+title: "Hoglins stay away from a Nether portal"
+category: defence
+version: "26.3"
+edition: java
+setup: "Stand next to a lit portal with hoglins around."
+result: "They do not come close. A respawn anchor works too."
+tries: unknown
+tested_by: sylwekkudaj-cmyk

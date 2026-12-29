@@ -1,0 +1,9 @@
+title: "A furnace stores XP when a hopper takes the items"
+category: farms
+version: "26.3"
+edition: java
+setup: "Smelt cactus. A hopper under the furnace takes the dye. Then take one item out by hand."
+result: "1,395 smelted cactus gave a player 30 levels at once."
+tries: unknown
+note: "The hopper takes the items, never the XP."
+tested_by: sylwekkudaj-cmyk

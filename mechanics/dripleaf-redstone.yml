@@ -1,0 +1,8 @@
+title: "Redstone keeps a big dripleaf up"
+category: redstone
+version: "26.3"
+edition: java
+setup: "Stand on a big dripleaf with and without a signal."
+result: "With a signal it stays up. Without one it drops you."
+tries: unknown
+tested_by: sylwekkudaj-cmyk

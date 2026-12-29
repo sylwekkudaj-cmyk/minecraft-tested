@@ -1,0 +1,8 @@
+title: "TNT minecarts throw arrows faster than a bow"
+category: combat
+version: "26.3"
+edition: java
+setup: "40 arrows floating over TNT minecarts, water in the ladder block and on the rail."
+result: "40 carts: 31 blocks per tick. 160 carts: 132. A full bow shoots at 3."
+tries: unknown
+tested_by: sylwekkudaj-cmyk

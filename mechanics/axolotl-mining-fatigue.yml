@@ -1,0 +1,8 @@
+title: "Killing a mob with an axolotl removes Mining Fatigue"
+category: survival
+version: "26.3"
+edition: java
+setup: "Get Mining Fatigue, then finish a mob that your axolotl attacks."
+result: "The effect is gone."
+tries: unknown
+tested_by: sylwekkudaj-cmyk

@@ -1,0 +1,9 @@
+title: "The arrow railgun is unreliable against a player in armour"
+category: combat
+version: "26.3"
+edition: java
+setup: "40 minecarts placed one at a time, target in netherite."
+result: "2 of 6 targets died."
+tries: 6
+note: "With carts placed by commands in one tick it looks much better than it is."
+tested_by: sylwekkudaj-cmyk

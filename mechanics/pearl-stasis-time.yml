@@ -1,0 +1,8 @@
+title: "A closed trapdoor teleports you in 0.2 seconds"
+category: redstone
+version: "26.3"
+edition: java
+setup: "Keep an ender pearl in a bubble column with an open trapdoor above. Close the trapdoor."
+result: "The player arrived after 0.2 seconds."
+tries: unknown
+tested_by: sylwekkudaj-cmyk

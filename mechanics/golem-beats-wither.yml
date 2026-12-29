@@ -1,0 +1,8 @@
+title: "An iron golem beats the Wither inside solid rock"
+category: defence
+version: "26.3"
+edition: java
+setup: "Dig a tunnel with about 15 blocks of rock on every side. Heal the golem with iron ingots."
+result: "The golem won in 26.5 seconds with 10-11 ingots. In the open it lost."
+tries: unknown
+tested_by: sylwekkudaj-cmyk

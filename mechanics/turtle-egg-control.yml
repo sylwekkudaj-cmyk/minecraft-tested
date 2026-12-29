@@ -1,0 +1,9 @@
+title: "Without the egg nobody falls into the pit"
+category: defence
+version: "26.3"
+edition: java
+setup: "The same pit as in turtle-egg-on-wall, but without an egg."
+result: "0 zombies in the pit."
+tries: unknown
+note: "The control for turtle-egg-on-wall."
+tested_by: sylwekkudaj-cmyk

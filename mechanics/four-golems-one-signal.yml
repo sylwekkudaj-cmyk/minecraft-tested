@@ -1,0 +1,8 @@
+title: "Dispensers can build four iron golems at once"
+category: redstone
+version: "26.3"
+edition: java
+setup: "Four golem bodies without heads, a dispenser with a carved pumpkin behind each, one dust line on top."
+result: "All four appear 2 ticks after the signal."
+tries: unknown
+tested_by: sylwekkudaj-cmyk

@@ -1,0 +1,9 @@
+title: "A bouncing ender pearl keeps its chunk running"
+category: farms
+version: "26.3"
+edition: java
+setup: "Throw a pearl into a bubble column and walk 700 blocks away."
+result: "Sugar cane in the pearl's chunk grew fully. In three other chunks nothing grew."
+tries: 1
+note: "Only the chunk the pearl is in."
+tested_by: sylwekkudaj-cmyk

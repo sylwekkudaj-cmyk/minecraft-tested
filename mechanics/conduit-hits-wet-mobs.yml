@@ -1,0 +1,8 @@
+title: "A full conduit hurts mobs in the water"
+category: defence
+version: "26.3"
+edition: java
+setup: "Build a conduit with 42 frame blocks under a moat. Let zombies walk in. Repeat with 41 blocks."
+result: "42 blocks: 4 damage to a wet zombie every 2 seconds. A dry zombie: nothing. 41 blocks: nothing."
+tries: unknown
+tested_by: sylwekkudaj-cmyk

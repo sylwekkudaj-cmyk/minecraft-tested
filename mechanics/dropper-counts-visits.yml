@@ -1,0 +1,8 @@
+title: "One step on a plate is exactly one item"
+category: redstone
+version: "26.3"
+edition: java
+setup: "A stone pressure plate over a dropper with cobblestone and a chest."
+result: "50 steps gave 50 cobblestone. Standing on it for 10 seconds gave 1."
+tries: unknown
+tested_by: sylwekkudaj-cmyk

@@ -1,0 +1,8 @@
+title: "Cats in boats all bring gifts"
+category: farms
+version: "26.3"
+edition: java
+setup: "Put 6 tamed cats in boats within 10 blocks of your bed and sleep."
+result: "5, 5 and 6 gifts on three nights. 6 loose cats gave 1, 0 and 0."
+tries: 3
+tested_by: sylwekkudaj-cmyk

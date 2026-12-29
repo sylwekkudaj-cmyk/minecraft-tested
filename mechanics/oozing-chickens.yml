@@ -1,0 +1,8 @@
+title: "Oozing turns chickens into slimes"
+category: farms
+version: "26.3"
+edition: java
+setup: "Give 10 chickens the Oozing effect and kill them."
+result: "20 slimes."
+tries: 1
+tested_by: sylwekkudaj-cmyk

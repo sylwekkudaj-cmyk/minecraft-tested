@@ -1,0 +1,8 @@
+title: "An allay forgets a note after 30 seconds"
+category: farms
+version: "26.3"
+edition: java
+setup: "Give an allay a carrot and play a note block once. Then repeat with a note every 10 seconds."
+result: "One note: 19 carrots delivered, then it left. A note every 10 s: 64 of 64 in 2 minutes."
+tries: unknown
+tested_by: sylwekkudaj-cmyk

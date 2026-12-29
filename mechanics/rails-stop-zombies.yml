@@ -1,0 +1,9 @@
+title: "Zombies do not cross rails on a low wall"
+category: defence
+version: "26.3"
+edition: java
+setup: "Put rails on a one block high wall around a villager."
+result: "Zombies, creepers and vindicators stay outside. Spiders and slimes walk across."
+tries: unknown
+note: "A crowd can push a zombie onto the rail."
+tested_by: sylwekkudaj-cmyk

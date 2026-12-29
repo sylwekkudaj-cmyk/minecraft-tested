@@ -1,0 +1,8 @@
+title: "Zombies cannot trample a turtle egg on a wall"
+category: defence
+version: "26.3"
+edition: java
+setup: "Put a turtle egg on a wall block next to a pit. Repeat with a full block."
+result: "On a wall the egg survived every time. On a full block a zombie jumped up and broke it."
+tries: 5
+tested_by: sylwekkudaj-cmyk

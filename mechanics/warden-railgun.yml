@@ -1,0 +1,9 @@
+title: "320 TNT minecarts and 40 arrows kill two wardens"
+category: combat
+version: "26.3"
+edition: java
+setup: "The same machine, two wardens 3 blocks away."
+result: "320 carts: both dead. 280 carts: 34 and 448 health left."
+tries: unknown
+note: "Without arrows the wardens keep 423 health, so the arrows do it."
+tested_by: sylwekkudaj-cmyk
